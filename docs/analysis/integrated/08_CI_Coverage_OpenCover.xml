@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CoverageSession>
+  <Summary numSequencePoints="41" visitedSequencePoints="41" numBranchPoints="18" visitedBranchPoints="18" sequenceCoverage="100" branchCoverage="100" maxCyclomaticComplexity="18" minCyclomaticComplexity="18" visitedClasses="1" numClasses="2" visitedMethods="1" numMethods="1" />
+  <Modules>
+    <Module hash="A4A23F9A-7DF9-4B9B-9973-91C69423507D">
+      <ModulePath>HandsOn14.Api.dll</ModulePath>
+      <ModuleTime>2026-12-10T02:43:03</ModuleTime>
+      <ModuleName>HandsOn14.Api</ModuleName>
+      <Files>
+        <File uid="1" fullPath="/home/runner/work/HandsOn14-ApplicationSecurity/HandsOn14-ApplicationSecurity/HandsOn14.Api/Program.cs" />
+      </Files>
+      <Classes>
+        <Class>
+          <Summary numSequencePoints="41" visitedSequencePoints="41" numBranchPoints="16" visitedBranchPoints="16" sequenceCoverage="100" branchCoverage="100" maxCyclomaticComplexity="16" minCyclomaticComplexity="16" visitedClasses="1" numClasses="1" visitedMethods="1" numMethods="1" />
+          <FullName>Program/&lt;&lt;Main&gt;$&gt;d__0</FullName>
+          <Methods>
+            <Method cyclomaticComplexity="16" nPathComplexity="16" sequenceCoverage="100" branchCoverage="100" isConstructor="False" isGetter="False" isSetter="False" isStatic="True">
+              <Summary numSequencePoints="41" visitedSequencePoints="41" numBranchPoints="16" visitedBranchPoints="16" sequenceCoverage="100" branchCoverage="100" maxCyclomaticComplexity="16" minCyclomaticComplexity="16" visitedClasses="0" numClasses="0" visitedMethods="1" numMethods="1" />
+              <MetadataToken />
+              <Name>System.Void Program/&lt;&lt;Main&gt;$&gt;d__0::MoveNext()</Name>
+              <FileRef uid="1" />
+              <SequencePoints>
+                <SequencePoint vc="23" uspid="4" ordinal="0" sl="4" sc="1" el="4" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="23" uspid="5" ordinal="1" sl="5" sc="1" el="5" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="23" uspid="6" ordinal="2" sl="6" sc="1" el="6" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="23" uspid="7" ordinal="3" sl="7" sc="1" el="7" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="23" uspid="8" ordinal="4" sl="8" sc="1" el="8" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="23" uspid="9" ordinal="5" sl="9" sc="1" el="9" ec="2" bec="2" bev="2" fileid="1" />
+                <SequencePoint vc="23" uspid="10" ordinal="6" sl="10" sc="1" el="10" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="23" uspid="11" ordinal="7" sl="11" sc="1" el="11" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="23" uspid="12" ordinal="8" sl="12" sc="1" el="12" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="23" uspid="13" ordinal="9" sl="13" sc="1" el="13" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="23" uspid="14" ordinal="10" sl="14" sc="1" el="14" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="21" uspid="15" ordinal="11" sl="15" sc="1" el="15" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="21" uspid="16" ordinal="12" sl="16" sc="1" el="16" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="21" uspid="17" ordinal="13" sl="17" sc="1" el="17" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="21" uspid="18" ordinal="14" sl="18" sc="1" el="18" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="21" uspid="19" ordinal="15" sl="19" sc="1" el="19" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="21" uspid="20" ordinal="16" sl="20" sc="1" el="20" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="23" uspid="21" ordinal="17" sl="21" sc="1" el="21" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="46" uspid="22" ordinal="18" sl="22" sc="1" el="22" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="44" uspid="23" ordinal="19" sl="23" sc="1" el="23" ec="2" bec="2" bev="2" fileid="1" />
+                <SequencePoint vc="27" uspid="24" ordinal="20" sl="24" sc="1" el="24" ec="2" bec="2" bev="2" fileid="1" />
+                <SequencePoint vc="32" uspid="25" ordinal="21" sl="25" sc="1" el="25" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="25" uspid="26" ordinal="22" sl="26" sc="1" el="26" ec="2" bec="2" bev="2" fileid="1" />
+                <SequencePoint vc="23" uspid="27" ordinal="23" sl="27" sc="1" el="27" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="6" uspid="28" ordinal="24" sl="28" sc="1" el="28" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="7" uspid="29" ordinal="25" sl="29" sc="1" el="29" ec="2" bec="4" bev="4" fileid="1" />
+                <SequencePoint vc="5" uspid="30" ordinal="26" sl="30" sc="1" el="30" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="5" uspid="31" ordinal="27" sl="31" sc="1" el="31" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="5" uspid="32" ordinal="28" sl="32" sc="1" el="32" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="5" uspid="33" ordinal="29" sl="33" sc="1" el="33" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="5" uspid="34" ordinal="30" sl="34" sc="1" el="34" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="5" uspid="35" ordinal="31" sl="35" sc="1" el="35" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="5" uspid="36" ordinal="32" sl="36" sc="1" el="36" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="5" uspid="37" ordinal="33" sl="37" sc="1" el="37" ec="2" bec="2" bev="2" fileid="1" />
+                <SequencePoint vc="5" uspid="38" ordinal="34" sl="38" sc="1" el="38" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="5" uspid="39" ordinal="35" sl="39" sc="1" el="39" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="9" uspid="40" ordinal="36" sl="40" sc="1" el="40" ec="2" bec="2" bev="2" fileid="1" />
+                <SequencePoint vc="5" uspid="41" ordinal="37" sl="41" sc="1" el="41" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="29" uspid="42" ordinal="38" sl="42" sc="1" el="42" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="24" uspid="43" ordinal="39" sl="43" sc="1" el="43" ec="2" bec="0" bev="0" fileid="1" />
+                <SequencePoint vc="23" uspid="44" ordinal="40" sl="44" sc="1" el="44" ec="2" bec="0" bev="0" fileid="1" />
+              </SequencePoints>
+              <BranchPoints>
+                <BranchPoint vc="21" uspid="9" ordinal="0" path="0" offset="166" offsetend="168" sl="9" fileid="1" />
+                <BranchPoint vc="2" uspid="9" ordinal="1" path="1" offset="166" offsetend="191" sl="9" fileid="1" />
+                <BranchPoint vc="21" uspid="23" ordinal="2" path="0" offset="256" offsetend="258" sl="23" fileid="1" />
+                <BranchPoint vc="23" uspid="23" ordinal="3" path="1" offset="256" offsetend="275" sl="23" fileid="1" />
+                <BranchPoint vc="1" uspid="26" ordinal="0" path="0" offset="12" offsetend="14" sl="26" fileid="1" />
+                <BranchPoint vc="2" uspid="26" ordinal="1" path="1" offset="12" offsetend="20" sl="26" fileid="1" />
+                <BranchPoint vc="5" uspid="29" ordinal="0" path="0" offset="2" offsetend="4" sl="29" fileid="1" />
+                <BranchPoint vc="1" uspid="29" ordinal="1" path="1" offset="2" offsetend="16" sl="29" fileid="1" />
+                <BranchPoint vc="1" uspid="29" ordinal="2" path="0" offset="21" offsetend="23" sl="29" fileid="1" />
+                <BranchPoint vc="5" uspid="29" ordinal="3" path="1" offset="21" offsetend="36" sl="29" fileid="1" />
+                <BranchPoint vc="1" uspid="37" ordinal="4" path="0" offset="112" offsetend="114" sl="37" fileid="1" />
+                <BranchPoint vc="5" uspid="37" ordinal="5" path="1" offset="112" offsetend="120" sl="37" fileid="1" />
+                <BranchPoint vc="2" uspid="40" ordinal="7" path="1" offset="167" offsetend="142" sl="40" fileid="1" />
+                <BranchPoint vc="5" uspid="40" ordinal="6" path="0" offset="167" offsetend="169" sl="40" fileid="1" />
+                <BranchPoint vc="3" uspid="24" ordinal="0" path="0" offset="16" offsetend="18" sl="24" fileid="1" />
+                <BranchPoint vc="1" uspid="24" ordinal="1" path="1" offset="16" offsetend="25" sl="24" fileid="1" />
+              </BranchPoints>
+              <MethodPoint vc="41" uspid="0" p8:type="SequencePoint" ordinal="0" offset="0" sc="0" sl="4" ec="1" el="44" bec="0" bev="0" fileid="1" xmlns:p8="xsi" />
+            </Method>
+          </Methods>
+        </Class>
+        <Class>
+          <Summary numSequencePoints="0" visitedSequencePoints="0" numBranchPoints="2" visitedBranchPoints="2" sequenceCoverage="100" branchCoverage="100" maxCyclomaticComplexity="2" minCyclomaticComplexity="2" visitedClasses="0" numClasses="1" visitedMethods="0" numMethods="0" />
+          <FullName>Program/&lt;&gt;c__DisplayClass0_0/&lt;&lt;&lt;Main&gt;$&gt;b__1&gt;d</FullName>
+          <Methods />
+        </Class>
+      </Classes>
+    </Module>
+  </Modules>
+</CoverageSession>
