@@ -1,0 +1,54 @@
+name: Application Security - CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  Lab__Before: 'false'
+
+jobs:
+  validate:
+    name: Build, SCA and Security Tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout source code
+        uses: actions/checkout@v4
+
+      - name: Set up .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Restore and audit dependencies
+        run: dotnet restore HandsOn14.ApplicationSecurity.slnx
+
+      - name: SCA - Vulnerable dependencies
+        run: dotnet list HandsOn14.ApplicationSecurity.slnx package --vulnerable --include-transitive
+
+      - name: Build solution
+        run: dotnet build HandsOn14.ApplicationSecurity.slnx --no-restore --no-incremental
+
+      - name: Run security tests and coverage
+        run: >
+          dotnet test HandsOn14.ApplicationSecurity.slnx
+          --no-build
+          --verbosity normal
+          --logger "trx;LogFileName=security-tests.trx"
+          --collect:"XPlat Code Coverage"
+          --results-directory TestResults
+          --
+          DataCollectionRunSettings.DataCollectors.DataCollector.Configuration.Format=opencover
+          "DataCollectionRunSettings.DataCollectors.DataCollector.Configuration.ExcludeByFile=**/*OpenApiXmlCommentSupport.generated.cs"
+
+      - name: Publish security validation artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: security-validation-results
+          path: TestResults/

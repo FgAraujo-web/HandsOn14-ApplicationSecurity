@@ -1,0 +1,8 @@
+@base = http://127.0.0.1:5214
+GET {{base}}/api/health
+###
+GET {{base}}/api/products?name=Demo
+###
+GET {{base}}/preview?text=Demo
+###
+GET {{base}}/api/private

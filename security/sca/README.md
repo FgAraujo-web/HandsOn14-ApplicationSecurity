@@ -1,0 +1,2 @@
+# SCA
+Executar `dotnet list HandsOn14.ApplicationSecurity.slnx package --vulnerable --include-transitive` e `dotnet list HandsOn14.ApplicationSecurity.slnx package --include-transitive`. Guardar resultados datados. Não instalar pacotes vulneráveis deliberadamente. Dependabot requer repositório GitHub e ativação das funcionalidades aplicáveis. A listagem não constitui por si só um gate de vulnerabilidades.

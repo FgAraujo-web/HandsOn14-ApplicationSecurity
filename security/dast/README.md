@@ -1,0 +1,2 @@
+# ZAP
+Executar apenas contra http://127.0.0.1:5214, aplicação própria com dados fictícios. No ZAP Desktop usar Automated Scan, começar pela análise passiva e exportar o relatório. Repetir com a mesma configuração em BEFORE e AFTER. O modo BEFORE omite apenas cabeçalhos; não contém injeção deliberada. A análise ativa e a automatização Docker ficam para validação posterior. Não expor a aplicação na rede.
